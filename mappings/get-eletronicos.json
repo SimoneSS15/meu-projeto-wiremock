@@ -1,0 +1,26 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPathPattern": "/api/eletronicos"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": [
+      {
+        "id": 101,
+        "nome": "Smartphone Top",
+        "marca": "Techcorp",
+        "preco": 4500.00
+      },
+      {
+        "id": 102,
+        "nome": "Notebook Essencial",
+        "marca": "PowerPC",
+        "preco": 2800.00
+      }
+    ]
+  }
+}
